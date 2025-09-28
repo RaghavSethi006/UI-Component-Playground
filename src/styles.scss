@@ -1,0 +1,49 @@
+// src/styles.scss
+@import '~@angular/material/prebuilt-themes/indigo-pink.css';
+
+html, body { 
+  height: 100%; 
+  margin: 0; 
+  font-family: Roboto, "Helvetica Neue", sans-serif; 
+}
+
+* {
+  box-sizing: border-box;
+}
+
+// Custom Material Design theme adjustments
+.mat-mdc-raised-button.mat-primary {
+  --mdc-protected-button-container-color: #2196f3;
+}
+
+.mat-mdc-outlined-button.mat-primary {
+  --mdc-outlined-button-outline-color: #2196f3;
+  --mdc-outlined-button-label-text-color: #2196f3;
+}
+
+// Custom scrollbar styling
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #c1c1c1;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #a8a8a8;
+}
+
+// Responsive utilities
+@media (max-width: 768px) {
+  .mat-mdc-form-field {
+    width: 100% !important;
+  }
+}
